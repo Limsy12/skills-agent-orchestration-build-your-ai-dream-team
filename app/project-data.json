@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "name": "Contributor Portal",
+      "owner": "Maya Chen",
+      "status": "In progress",
+      "recentActivity": "Completed the account settings review",
+      "priority": "High",
+      "summary": "Make it easier for contributors to find onboarding guidance and manage their profile."
+    },
+    {
+      "name": "API Reliability",
+      "owner": "Jordan Lee",
+      "status": "At risk",
+      "recentActivity": "Investigating elevated response times in project search",
+      "priority": "High",
+      "summary": "Improve the reliability of the services contributors use to discover project updates."
+    },
+    {
+      "name": "Community Onboarding",
+      "owner": "Sam Rivera",
+      "status": "On track",
+      "recentActivity": "Published the revised first-week checklist",
+      "priority": "Medium",
+      "summary": "Give new contributors a friendly, consistent path from joining to their first contribution."
+    },
+    {
+      "name": "Release Readiness",
+      "owner": "Alex Morgan",
+      "status": "On track",
+      "recentActivity": "Reviewed the release checklist with maintainers",
+      "priority": "Low",
+      "summary": "Bring release notes, quality checks, and handoff information together for each milestone."
+    }
+  ]
+}
